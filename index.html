@@ -1,6 +1,6 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#101e32"><title>星夜礼物 · 接住圣诞的心意</title><link rel="stylesheet" href="style.css?v=9"></head>
-<body><audio id="bgm" src="christmas-bells.wav" preload="none" loop></audio><main id="game"><canvas id="scene" aria-label="圣诞夜雪地游戏画面"></canvas>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#101e32"><title>星夜礼物 · 接住圣诞的心意</title><link rel="stylesheet" href="style.css?v=10"></head>
+<body><audio id="bgm" preload="auto" loop playsinline><source src="christmas-bells.m4a" type="audio/mp4"><source src="christmas-bells.wav" type="audio/wav"></audio><main id="game"><canvas id="scene" aria-label="圣诞夜雪地游戏画面"></canvas>
 <header><div class="brand">✦ 星夜礼物<small>A LITTLE CHRISTMAS MAGIC</small></div><button id="sound" aria-label="打开背景音乐" aria-pressed="false">♫ 打开</button></header>
 <div class="stats"><span id="round">第 1 / 3 关</span><span>最佳 <b id="best">0</b></span></div>
 <div id="hud"><small id="phase">看准指针</small><strong id="value">90°</strong><span id="hint">点击发射，锁定指针角度</span></div>
@@ -16,4 +16,4 @@
 </svg><p class="dialHint">指针来回摆动，看准时机！</p><button id="launch" class="primary">点击发射礼盒 ✦</button></div>
 <div id="controls" hidden><button id="left" aria-label="向左移动">◀</button><span>按住移动雪橇<br>接住下落的礼盒</span><button id="right" aria-label="向右移动">▶</button></div>
 <section id="result" hidden aria-live="polite"><div id="resultIcon">🎁</div><small id="resultLabel">礼盒打开了</small><h2 id="resultTitle">接住了！</h2><div id="points">0</div><p id="resultText"></p><button id="next" class="primary">下一关</button><button id="finalGift" class="primary" hidden>恭喜你完成了全部三关，点击获得最终大礼</button></section>
-<footer>SNOWFLAKES & WISHES · 星夜礼物</footer></main><script src="game.js?v=9"></script></body></html>
+<footer>SNOWFLAKES & WISHES · 星夜礼物</footer></main><script src="game.js?v=10"></script></body></html>
